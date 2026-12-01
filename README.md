@@ -1,2 +1,0 @@
-# Haha.lua
-İdk.lua
